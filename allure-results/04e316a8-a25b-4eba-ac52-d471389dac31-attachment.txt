@@ -1,0 +1,17 @@
+
+1. Загрузка главной страницы...
+Главная страницы загружена (Статус: 200)
+✓ Название сверено: Airport Gap - An API to fetch and save information about your favorite airports
+
+2. Переход в документацию API...
+Страница документации загружена (Статус: 200)
+✓ Название документа сверены: Airport Gap - An API to fetch and save information about your favorite airports
+
+3. Нажимаем на 'HTTP Status Codes'...
+✓ HTTP Status Codes нажата
+
+4. Возвращаемся на исходную страницу...
+✓ Переход на исходную страницу прошел успешно!
+
+✅ Тест прошел успешно!
+⏱ Время выполнения: 0:01:00.371482
