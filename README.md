@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Тестирование новигации по сайту Airportgap.com
 
 *Основная цель проекта - это тестирование навигации по основным
@@ -29,3 +30,7 @@
 
 ### Запуск с headless-режиме:
 *pytest --headed*
+=======
+# autotest_airport3
+autotest airport gap3
+>>>>>>> 41b849ff8753c94ba53f3ad8b0ad3941bf4581ee
